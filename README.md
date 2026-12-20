@@ -6,4 +6,8 @@
 
 红队 133 条 → 漏 0（0.0%）；正常 C4 最大分 0.162（阈值 0.25）。
 
+---
+
+**主仓库**: https://github.com/Ansel-official/traceformer · **论文**: [Traceformer V1.0 论文](https://github.com/Ansel-official/traceformer/blob/main/docs/42-paper-v1.0.md) · **站点**: https://ansel-official.github.io/traceformer/
+
 All Rights Reserved © Ansel
